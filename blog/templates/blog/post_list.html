@@ -1,0 +1,7 @@
+
+{% for post in posts %}
+    <h2><a href="{% url 'post_detail' post.pk %}">{{ post.title }}</a></h2>
+    <p>{{ post.content|truncatewords:30 }}</p>
+    <p>By {{ post.author.username }} on {{ post.created_at }}</p>
+{% endfor %}
+<a href="{% url 'post_create' %}">Create New Post</a>

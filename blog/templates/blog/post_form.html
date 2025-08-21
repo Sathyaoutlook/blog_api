@@ -1,0 +1,8 @@
+
+<form method="post">
+    {% csrf_token %}
+    <input type="text" name="title" placeholder="Title" value="{{ post.title|default:'' }}" required><br>
+    <textarea name="content" placeholder="Content" required>{{ post.content|default:'' }}</textarea><br>
+    <button type="submit">Save</button>
+</form>
+<a href="{% url 'post_list' %}">Back to List</a>

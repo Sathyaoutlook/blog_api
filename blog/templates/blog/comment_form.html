@@ -1,0 +1,7 @@
+
+<form method="post">
+    {% csrf_token %}
+    <textarea name="content" placeholder="Comment" required></textarea><br>
+    <button type="submit">Add Comment</button>
+</form>
+<a href="{% url 'post_detail' post.pk %}">Back to Post</a>
